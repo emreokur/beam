@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="beam_bg" x1="512" y1="100" x2="512" y2="924" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38A3FF" />
+      <stop offset="50%" stop-color="#0A84FF" />
+      <stop offset="100%" stop-color="#0045B8" />
+    </linearGradient>
+    <linearGradient id="beam_rim" x1="512" y1="100" x2="512" y2="924" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.14" />
+    </linearGradient>
+    <linearGradient id="beam_cone" x1="340" y1="430" x2="860" y2="610" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0" />
+    </linearGradient>
+    <linearGradient id="beam_pill" x1="252" y1="422" x2="772" y2="602" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0.88" />
+    </linearGradient>
+    <filter id="beam_drop" x="60" y="76" width="904" height="904" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#002366" flood-opacity="0.40" />
+    </filter>
+    <filter id="beam_pill_drop" x="210" y="388" width="604" height="260" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#002266" flood-opacity="0.28" />
+    </filter>
+    <clipPath id="beam_clip">
+      <rect x="100" y="100" width="824" height="824" rx="185" />
+    </clipPath>
+  </defs>
+
+  <g filter="url(#beam_drop)">
+    <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#beam_bg)" />
+    <g clip-path="url(#beam_clip)">
+      <!-- Diagonal volumetric spotlight cone -->
+      <polygon points="342,438 924,250 924,784 342,586" fill="url(#beam_cone)" />
+    </g>
+    <rect x="104" y="104" width="816" height="816" rx="181" stroke="url(#beam_rim)" stroke-width="4" />
+  </g>
+
+  <!-- Liquid Glass Search Capsule -->
+  <g filter="url(#beam_pill_drop)">
+    <rect x="242" y="424" width="540" height="176" rx="88" fill="url(#beam_pill)" />
+    <rect x="245" y="427" width="534" height="170" rx="85" stroke="#FFFFFF" stroke-width="4" />
+  </g>
+
+  <!-- Clean magnifying glyph inside capsule -->
+  <circle cx="332" cy="512" r="34" stroke="#0055D4" stroke-width="13" />
+  <line x1="358" y1="538" x2="382" y2="562" stroke="#0055D4" stroke-width="13" stroke-linecap="round" />
+  <rect x="430" y="497" width="246" height="30" rx="15" fill="#0A84FF" fill-opacity="0.24" />
+</svg>

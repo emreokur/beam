@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Build artifacts
+build/
+core/target/
+app/.build/
+DerivedData/
+xcuserdata/
+*.app
+*.icns
+*.zip
+*.log
+
+# Databases and local user data
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+config.json
+state.json
+
+# Secrets and signing material
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+sentry.properties
